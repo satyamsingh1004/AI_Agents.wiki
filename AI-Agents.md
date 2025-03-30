@@ -6,3 +6,7 @@
 ### Key features of an AI agent
 * Reasoning
 * Acting
+* Observing
+* Planning
+* Collaborating
+* Self-refining
