@@ -12,3 +12,5 @@
 * Self-refining
 
 ![image](https://github.com/user-attachments/assets/a81b99c2-e6a6-4453-8b29-14834666fdd5)
+
+* Every agent defines its role, personality, and communication style
