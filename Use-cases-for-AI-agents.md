@@ -16,6 +16,7 @@ Lastly, they working to develop an assistant to help their front-line employees 
    and increasingly personalized shopping journey for its customers.  Today, with **Vertex AI Search for Retail**, Dunelm can now offer Google-quality 
    product discovery on its website, resulting in a significantly improved search experience for its customers.
    Refrence: https://corporate.dunelm.com/news/2024/dunelm-enhances-product-discovery-with-google-clouds-advanced-generative-ai-technology/
+5. GroupBy, an ecommerce service provider, developed an **AI-first Search and Discovery Platform powered by Vertex AI Search for Retail**.
 # Employee agents
 # Creative agents
 # Data agents
