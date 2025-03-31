@@ -20,6 +20,9 @@ Lastly, they working to develop an assistant to help their front-line employees 
 6. Magalu, one of Brazil’s largest retailers, has put customer service at the center of its AI strategy, including using Vertex AI to create “Lu’s 
    Brain” to power **an interactive conversational agent **for Lu, Magalu's popular brand persona (the 3D bot has more than 14 million followers 
    between TikTok and Instagram).
+7. Mercado Libre has incorporated **semantic search into its digital shopping platforms, using AI embeddings from the Vertex AI Agent Builder**, which 
+   greatly improved product recommendations and discoverability for more than 200 million consumers across Latin America.
+   Reference: https://www.youtube.com/watch?v=JBB14QNqoLA
 # Employee agents
 # Creative agents
 # Data agents
