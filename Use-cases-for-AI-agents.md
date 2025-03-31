@@ -27,6 +27,7 @@ Lastly, they working to develop an assistant to help their front-line employees 
 9. Wendy’s FreshAI pairs Gemini’s conversational AI capability with audio and visual elements to create a deeply personalized and tailored experience 
    that is consistent and enjoyable for Wendy’s customers by freeing workers to focus on excellent service and meal preparation — marking the next 
    evolution in the quick-serve restaurants.
+   Reference: http://wendys.com/blog/drive-thru-innovation-wendys-freshai
 # Employee agents
 # Creative agents
 # Data agents
