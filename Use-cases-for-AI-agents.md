@@ -24,6 +24,9 @@ Lastly, they working to develop an assistant to help their front-line employees 
    greatly improved product recommendations and discoverability for more than 200 million consumers across Latin America.
    Reference: https://www.youtube.com/watch?v=JBB14QNqoLA
 8. Tokopedia, an Indonesian ecommerce leader, is using **Vertex AI to improve data quality**,
+9. Wendy’s FreshAI pairs Gemini’s conversational AI capability with audio and visual elements to create a deeply personalized and tailored experience 
+   that is consistent and enjoyable for Wendy’s customers by freeing workers to focus on excellent service and meal preparation — marking the next 
+   evolution in the quick-serve restaurants.
 # Employee agents
 # Creative agents
 # Data agents
