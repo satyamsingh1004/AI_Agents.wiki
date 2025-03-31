@@ -13,7 +13,8 @@ Lastly, they working to develop an assistant to help their front-line employees 
    7212389595282296832-Xwpz?utm_source=share&utm_medium=member_desktop
 4. Dunelm has partnered with Google Cloud to enhance its online shopping experience with a new **gen AI-driven product discovery solution**, 
    transitioning from a first-generation search engine to **Google Cloud's Vertex AI Search for Retail platform**, Dunelm aimed to provide a seamless 
-   and increasingly personalized shopping journey for its customers. 
+   and increasingly personalized shopping journey for its customers.  Today, with **Vertex AI Search for Retail**, Dunelm can now offer Google-quality 
+   product discovery on its website, resulting in a significantly improved search experience for its customers.
    Refrence: https://corporate.dunelm.com/news/2024/dunelm-enhances-product-discovery-with-google-clouds-advanced-generative-ai-technology/
 # Employee agents
 # Creative agents
