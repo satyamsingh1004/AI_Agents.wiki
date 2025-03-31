@@ -5,6 +5,8 @@ Lastly, they working to develop an assistant to help their front-line employees 
 
 2. BrainLogic uses Anthropic’s Claude models on Vertex AI to power Zapia, a personal AI assistant. Zapia supports millions of users with product 
    discovery, local business searches, and purchase assistance, resulting in over 90% positive user feedback.
+   BrainLogic AI built its **personal AI assistant**, Zapia, to provide Latin Americans with a conversational commerce platform that saves money and 
+   time.
    Reference: https://cloud.google.com/customers/brainlogic?hl=en&e=48754805
 # Employee agents
 # Creative agents
