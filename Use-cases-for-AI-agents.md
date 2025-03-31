@@ -8,6 +8,9 @@ Lastly, they working to develop an assistant to help their front-line employees 
    BrainLogic AI built its **personal AI assistant**, Zapia, to provide Latin Americans with a conversational commerce platform that saves money and 
    time.
    Reference: https://cloud.google.com/customers/brainlogic?hl=en&e=48754805
+3. Carrefour Taiwan's AI Sommelier  **a conversational AI service integrated into its app**, helps customers select wines based on their preferences.
+   Reference: https://www.linkedin.com/posts/carrefour-taiwan_%E5%AE%B6%E6%A8%82%E7%A6%8Fappai%E4%BE%8D%E9%85%92%E5%B8%AB%E6%9C%8D%E5%8B%99-activity- 
+   7212389595282296832-Xwpz?utm_source=share&utm_medium=member_desktop
 # Employee agents
 # Creative agents
 # Data agents
