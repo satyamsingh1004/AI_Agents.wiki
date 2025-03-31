@@ -17,6 +17,9 @@ Lastly, they working to develop an assistant to help their front-line employees 
    product discovery on its website, resulting in a significantly improved search experience for its customers.
    Refrence: https://corporate.dunelm.com/news/2024/dunelm-enhances-product-discovery-with-google-clouds-advanced-generative-ai-technology/
 5. GroupBy, an ecommerce service provider, developed an **AI-first Search and Discovery Platform powered by Vertex AI Search for Retail**.
+6. Magalu, one of Brazil’s largest retailers, has put customer service at the center of its AI strategy, including using Vertex AI to create “Lu’s 
+   Brain” to power **an interactive conversational agent **for Lu, Magalu's popular brand persona (the 3D bot has more than 14 million followers 
+   between TikTok and Instagram).
 # Employee agents
 # Creative agents
 # Data agents
