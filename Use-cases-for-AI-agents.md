@@ -39,3 +39,6 @@ Lastly, they working to develop an assistant to help their front-line employees 
 
 Reference
 * https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders
+
+Continue:
+https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders
