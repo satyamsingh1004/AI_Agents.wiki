@@ -23,6 +23,7 @@ Lastly, they working to develop an assistant to help their front-line employees 
 7. Mercado Libre has incorporated **semantic search into its digital shopping platforms, using AI embeddings from the Vertex AI Agent Builder**, which 
    greatly improved product recommendations and discoverability for more than 200 million consumers across Latin America.
    Reference: https://www.youtube.com/watch?v=JBB14QNqoLA
+8. Tokopedia, an Indonesian ecommerce leader, is using **Vertex AI to improve data quality**,
 # Employee agents
 # Creative agents
 # Data agents
